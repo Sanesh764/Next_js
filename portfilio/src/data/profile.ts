@@ -31,7 +31,7 @@ export const personalInfo = {
   headline: "Engineering ideas into meaningful digital experiences.",
   subheadline:
     "I build websites, full-stack applications and AI-powered systems that help businesses turn ideas into practical digital products.",
-  photo: "/sanesh-1.png",
+  photo: "/sanesh-editorial.png",
   availability: "Available for freelance projects",
   location: "Bihar, India · Working Remotely",
   email: "sanesh7644@gmail.com",

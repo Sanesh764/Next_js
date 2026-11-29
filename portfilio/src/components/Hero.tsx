@@ -103,7 +103,7 @@ export function Hero() {
               <div className="editorial-card relative overflow-hidden rounded-xl p-3">
                 <div className="relative aspect-[4/4.5] w-full overflow-hidden rounded-lg bg-cream">
                   <Image
-                    src="/sanesh-1.png"
+                    src="/sanesh-editorial.png"
                     alt="Sanesh Kumar — Full Stack Developer"
                     fill
                     priority

@@ -61,7 +61,7 @@ export const metadata: Metadata = {
       "Engineering ideas into meaningful digital experiences. Explore client services, featured projects, and start a project.",
     images: [
       {
-        url: "/sanesh-1.png",
+        url: "/sanesh-editorial.png",
         alt: "Sanesh Kumar — Full Stack Developer",
       },
     ],
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     title: "Sanesh Kumar — Full Stack Developer & Business Web Systems",
     description:
       "I build websites, management systems, and AI-enabled web applications for businesses and founders.",
-    images: ["/sanesh-1.png"],
+    images: ["/sanesh-editorial.png"],
   },
   robots: {
     index: true,
